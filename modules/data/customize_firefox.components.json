@@ -1,0 +1,32 @@
+{
+    "context": "chrome",
+    "forget": {
+        "selectorData": "wrapper-panic-button",
+        "strategy": "id",
+        "groups": []
+    },
+
+    "history": {
+        "selectorData": "wrapper-history-panelmenu",
+        "strategy": "id",
+        "groups": []
+    },
+
+     "library": {
+         "selectorData": "wrapper-library-button",
+         "strategy": "id",
+         "groups": []
+     },
+
+    "search-bar": {
+        "selectorData": "wrapper-search-container",
+        "strategy": "id",
+        "groups": []
+    },
+
+    "customize-page": {
+        "selectorData": "customization-container",
+        "strategy": "id",
+        "groups": []
+    }
+}

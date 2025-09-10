@@ -1,0 +1,19 @@
+---
+transforms:
+  - fx_desktop_qa_automation_taskgraph.transforms.lint:transforms
+
+task-defaults:
+  worker-type: t-linux-wayland
+  worker:
+    max-run-time: 1800
+
+tasks:
+  linux:
+    run:
+      using: run-task
+      cwd: "{checkout}"
+      command: |-
+        pip3 install 'ruff>=0.4.8,<0.5'
+        mv ./dev_pyproject.toml ./pyproject.toml;
+        python3 -m ruff format .;
+        python3 -m ruff check .;

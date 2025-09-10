@@ -1,0 +1,13 @@
+{
+  "region": "PL",
+  "sites": [
+    "ceneo",
+    "cocolita",
+    "demo",
+    "duka",
+    "tanie-leczenie",
+    "zalando"
+  ],
+  "tests": [
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "region": "BE",
+  "sites": [
+    "brico",
+    "demo",
+    "douglas",
+    "standaardboekhandel",
+    "toychamp",
+    "torfs"
+  ],
+  "tests": [
+  ]
+}

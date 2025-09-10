@@ -1,0 +1,118 @@
+{
+    "context": "chrome",
+    "tab-by-title": {
+        "selectorData": "tab[label='{title}']",
+        "strategy": "css",
+        "groups": [
+            "doNotCache",
+            "tabSelector"
+        ]
+    },
+
+    "tab-by-index": {
+        "selectorData": "tab[linkedpanel$='-{index}']",
+        "strategy": "css",
+        "groups": [
+            "doNotCache",
+            "tabSelector"
+        ]
+    },
+
+    "newtab-button": {
+        "selectorData": "tabs-newtab-button",
+        "strategy": "id",
+        "groups": [
+            "requiredForPage"
+        ]
+    },
+
+    "tab-icon-overlay": {
+        "selectorData": "tab-icon-overlay",
+        "strategy": "class",
+        "groups": []
+    },
+
+    "tab-title": {
+        "selectorData": "tab-text",
+        "strategy": "class",
+        "groups": [
+            "subTabOnly"
+        ]
+    },
+
+    "list-all-tabs-button": {
+        "selectorData": "alltabs-button",
+        "strategy": "id",
+        "groups": [
+            "requiredForPage",
+            "doNotCache"
+        ]
+    },
+
+    "all-tabs-menu": {
+        "selectorData": "allTabsMenu-allTabsView",
+        "strategy": "id",
+        "groups": [
+            "allTabsMenu"
+        ]
+    },
+
+    "all-tabs-menu-scrollbar": {
+        "selectorData": "#alltabs-popup scrollbox",
+        "strategy": "css",
+        "groups": [
+            "allTabsMenu"
+        ]
+    },
+
+    "all-tabs-entry": {
+        "selectorData": "all-tabs-item",
+        "strategy": "class",
+        "groups": [
+            "allTabsMenu"
+        ]
+    },
+
+    "all-tabs-entry-selected": {
+        "selectorData": "toolbaritem.all-tabs-item[selected='true']",
+        "strategy": "css",
+        "groups": [
+            "allTabsMenu"
+        ]
+    },
+
+    "tab-scrollbox": {
+        "selectorData": "tabbrowser-arrowscrollbox",
+        "strategy": "id",
+        "groups": []
+    },
+
+    "tab-scrollbox-left-button": {
+        "selectorData": "scrollbutton-up",
+        "strategy": "id",
+        "shadowParent": "tab-scrollbox",
+        "groups": []
+    },
+
+    "tab-scrollbox-right-button": {
+        "selectorData": "scrollbutton-down",
+        "strategy": "id",
+        "shadowParent": "tab-scrollbox",
+        "groups": []
+    },
+
+    "tab-icon": {
+        "selectorData": "tab-icon-image",
+        "strategy": "class",
+        "groups": []
+    },
+
+    "tab-x-icon": {
+        "selectorData": "image[class='tab-close-button close-icon']",
+        "strategy": "css",
+        "groups": [
+            "doNotCache"
+        ]
+    }
+
+}

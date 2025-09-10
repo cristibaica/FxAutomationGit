@@ -1,0 +1,17 @@
+{
+  "region": "FR",
+  "sites": [
+    "amazon",
+    "artsper",
+    "cdiscount",
+    "decathlon",
+    "demo",
+    "ebay",
+    "fnac",
+    "leroymerlin",
+    "vans",
+    "yellowkorner"
+  ],
+  "tests": [
+  ]
+}

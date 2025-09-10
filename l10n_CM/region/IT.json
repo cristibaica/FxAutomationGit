@@ -1,0 +1,14 @@
+{
+  "region": "IT",
+  "sites": [
+    "calvinklein",
+    "douglas",
+    "ebay",
+    "euronics",
+    "thenorthface",
+    "tiffany",
+    "zalando"
+  ],
+  "tests": [
+  ]
+}
